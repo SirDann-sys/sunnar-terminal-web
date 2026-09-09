@@ -64,24 +64,24 @@ function slotVazio(n) {
 /** @type {Product[]} */
 export const PRODUCTS = [
   {
-    code: "SUNNAR_01",
-    name: "Sunnar Terminal",
+    code: "TRAPDOOR_01",
+    name: "TrapDoor",
     type: "web",
-    tagline: "Este site. SPA cyberpunk em HTML, CSS e JavaScript puro — sem framework, sem build.",
+    tagline: "Cola um contrato de aluguel, recebe as cláusulas que violam a Lei do Inquilinato.",
     why:
-      "Queria uma vitrine que rodasse em qualquer navegador sem dependência nenhuma, " +
-      "e que o próprio código fosse a prova de capacidade.",
-    chips: ["JavaScript", "CSS", "Cloudflare Pages"],
+      "Já vi gente assinando contrato de aluguel sem entender o que estava " +
+      "aceitando — queria algo que lesse a letra miúda em segundos e citasse a lei.",
+    chips: ["Python", "Anthropic API", "Streamlit"],
     media: {
       kind: "img",
-      path: "github.com/SirDann-sys/sunnar-terminal-web",
-      src: "img/sunnar-terminal-v1.webp",
-      alt: "Tela inicial do Sunnar Terminal: o nome SUNNAR em destaque sobre o terminal de navegação",
+      path: "github.com/SirDann-sys/trapdoor",
+      src: "img/trapdoor-v1.webp",
+      alt: "TrapDoor analisando um contrato de aluguel: cláusulas abusivas destacadas com a regra e o artigo violado",
       w: 1200,
       h: 675,
     },
-    demo: "https://sunnar.com.br/",
-    repo: "https://github.com/SirDann-sys/sunnar-terminal-web",
+    demo: null,
+    repo: "https://github.com/SirDann-sys/trapdoor",
     meta: "2026",
   },
   {
@@ -105,5 +105,28 @@ export const PRODUCTS = [
     repo: "https://github.com/SirDann-sys/kitsune-badge",
     meta: "2026",
   },
-  slotVazio(3),
+  {
+    code: "SUNNAR_01",
+    name: "Sunnar Terminal",
+    type: "web",
+    tagline: "Este site. SPA cyberpunk em HTML, CSS e JavaScript puro — sem framework, sem build.",
+    why:
+      "Queria uma vitrine que rodasse em qualquer navegador sem dependência nenhuma, " +
+      "e que o próprio código fosse a prova de capacidade.",
+    chips: ["JavaScript", "CSS", "Cloudflare Pages"],
+    media: {
+      kind: "img",
+      path: "github.com/SirDann-sys/sunnar-terminal-web",
+      src: "img/sunnar-terminal-v1.webp",
+      alt: "Tela inicial do Sunnar Terminal: o nome SUNNAR em destaque sobre o terminal de navegação",
+      w: 1200,
+      h: 675,
+    },
+    demo: "https://sunnar.com.br/",
+    repo: "https://github.com/SirDann-sys/sunnar-terminal-web",
+    meta: "2026",
+  },
+  slotVazio(4),
+  slotVazio(5),
+  slotVazio(6),
 ];

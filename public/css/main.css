@@ -603,6 +603,7 @@ a {
 img.media-body {
   object-fit: cover;
   object-position: top center;
+  height: auto;
   transition: transform 0.45s var(--ease);
 }
 
