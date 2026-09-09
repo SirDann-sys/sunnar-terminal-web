@@ -1,0 +1,69 @@
+/* Design tokens: paleta grafite, tipografia, raios, timings, z-index.
+   Fonte da verdade de todo valor visual do projeto. */
+
+:root {
+  /* ---- Fundos em camadas (grafite) ---- */
+  --bg-graphite-900: #0a0c10; /* base do body (grafite profundo) */
+  --bg-graphite-800: #12151c; /* superfície de seções / trilha do CRT */
+  --bg-graphite-700: #1b1f28; /* painéis elevados / cards base */
+
+  /* Alias legado — mantido para não quebrar CSS anterior. */
+  --bg-dark: var(--bg-graphite-900);
+
+  /* ---- Neons ---- */
+  --neon-cyan: #00f3ff;
+  --neon-magenta: #ff00e5;
+  --neon-cyan-dim: #0aa5ad; /* ciano dessaturado (estados de repouso) */
+
+  /* ---- Texto ---- */
+  --text-primary: #e6edf3; /* corpo (branco levemente frio) */
+  --text-muted: #8b95a5; /* secundário / metadados */
+
+  /* ---- Status ---- */
+  --status-live: #39ff14; /* verde-terminal — badge LIVE */
+  --status-wip: #ffb020; /* âmbar — BETA / SOON */
+  --danger: #ff3b3b; /* erros / mensagens críticas */
+
+  /* ---- Superfícies traslúcidas (glass) ---- */
+  --glass-fill: rgba(27, 31, 40, 0.45); /* graphite-700 @ 45% */
+  --glass-border: rgba(0, 243, 255, 0.15); /* borda ciano sutil */
+  --glass-border-hover: rgba(0, 243, 255, 0.45);
+  --glass-edge: rgba(255, 255, 255, 0.05); /* brilho de topo */
+
+  /* ---- Tipografia ---- */
+  --font-display: "Orbitron", sans-serif; /* títulos / headings */
+  --font-mono: "Share Tech Mono", monospace; /* corpo / terminal */
+
+  /* Escala tipográfica fluida */
+  --fs-hero: clamp(2.5rem, 6vw, 5rem);
+  --fs-h2: clamp(1.5rem, 3vw, 2.25rem);
+  --fs-h3: clamp(1.15rem, 2vw, 1.5rem);
+  --fs-body: clamp(0.95rem, 1.2vw, 1.05rem);
+  --fs-small: clamp(0.75rem, 1vw, 0.85rem);
+
+  /* ---- Raios ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* ---- Blur do glass ---- */
+  --blur-glass: 12px;
+
+  /* ---- Timings / transições ---- */
+  --transition-fast: 0.15s;
+  --transition-base: 0.25s;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ---- Glows ---- */
+  --glow-cyan: 0 0 8px var(--neon-cyan);
+  --glow-cyan-strong: 0 0 18px rgba(0, 243, 255, 0.55);
+  --glow-magenta: 0 0 12px var(--neon-magenta);
+
+  /* ---- CRT ---- */
+  --crt-line-opacity: 0.18;
+  --crt-flicker-speed: 120ms;
+
+  /* ---- Camadas (z-index) ---- */
+  --z-header: 100;
+  --z-crt: 9999;
+}

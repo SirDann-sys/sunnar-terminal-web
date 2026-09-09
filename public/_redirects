@@ -1,0 +1,3 @@
+# Navegadores/bots requisitam /favicon.ico na raiz por padrão; o ícone
+# vive em /icons/ — redireciona para evitar 404.
+/favicon.ico   /icons/favicon.ico   301

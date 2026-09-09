@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfólio de Danilo Mendes Bomfim — técnico em eletrônica escrevendo software. Projetos em Flutter, Python e infraestrutura local. Aberto a estágio."
+  />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0a0c10" />
+  <title>SUNNAR_TERMINAL · Danilo Mendes Bomfim</title>
+
+  <!-- Favicon / ícones do app (self-hosted em icons/) -->
+  <link rel="icon" href="icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <!-- Fontes locais (self-hosted): Orbitron + Share Tech Mono.
+       Sem dependência do Google Fonts — zero vazamento de IP. -->
+  <link rel="preload" href="css/fonts/orbitron-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="css/fonts/sharetechmono-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/fonts.css" />
+
+  <!-- Design tokens -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <!-- Estilos globais -->
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <!-- Container principal da SPA: abriga as views (sections) -->
+  <main id="app">
+    <!-- View: sequência de boot (injetada por js/views/boot.js) -->
+    <section id="boot" class="view" aria-label="Inicialização do sistema"></section>
+
+    <!-- View: mainframe / home da marca (injetada por js/views/mainframe.js) -->
+    <section id="mainframe" class="view" aria-label="Mainframe SUNNAR"></section>
+
+    <!-- View: vault / catálogo (injetada por js/views/vault.js) -->
+    <section id="vault" class="view" aria-label="Vitrine de produtos"></section>
+
+    <!-- View: saída do comando whoami (injetada por js/views/whoami.js) -->
+    <section id="whoami" class="view" aria-label="Saída do comando whoami"></section>
+  </main>
+
+  <!-- Navegação híbrida global: terminal fixo na base (Point & Click CLI).
+       Persistente em todas as views após o boot. Botões injetados por js/terminal.js. -->
+  <footer id="terminal-nav" class="terminal-nav glass hidden" aria-label="Terminal de navegação">
+    <button
+      type="button"
+      class="prompt"
+      id="prompt-toggle"
+      aria-controls="cmd-list"
+      aria-expanded="false"
+    >
+      <span class="prompt-user">sunnar@root:~$</span>
+      <span class="prompt-input"></span>
+      <span class="prompt-cursor" aria-hidden="true"></span>
+      <span class="prompt-hint" aria-hidden="true">▲</span>
+    </button>
+    <div class="cmd-list" id="cmd-list" role="group" aria-label="Comandos de navegação"></div>
+
+    <!-- Anúncio único do comando executado. O prompt acima NÃO tem
+         aria-live de propósito: a digitação char-a-char geraria um
+         anúncio por caractere. Preenchido por js/terminal.js. -->
+    <span class="sr-only" id="cmd-status" role="status"></span>
+  </footer>
+
+  <!-- Overlay de CRT: scanlines + flicker + vignette (decorativo, pointer-events:none) -->
+  <div id="crt-overlay" aria-hidden="true"></div>
+
+  <!-- Entry point (ES Module) — importa roteador, terminal e views -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

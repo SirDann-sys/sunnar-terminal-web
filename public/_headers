@@ -1,0 +1,21 @@
+# Cabeçalhos de segurança (Cloudflare Pages).
+# Site 100% estático e self-hosted → CSP restrito, sem 'unsafe-inline'.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+# Mídia dos cards do #vault: versione o nome do arquivo ao trocar uma
+# captura (kitsune-badge-v1.webp -> v2.webp) — o cache abaixo é immutable.
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fontes locais: conteúdo imutável, cache longo.
+/css/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

@@ -1,0 +1,10 @@
+{
+  "name": "sunnar-terminal-web",
+  "private": true,
+  "type": "module",
+  "description": "Portfólio web de Danilo Mendes Bomfim — SPA cyberpunk terminal, sem framework nem build.",
+  "scripts": {
+    "start": "npx serve public",
+    "check": "node scripts/check.mjs"
+  }
+}
