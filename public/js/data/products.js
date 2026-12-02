@@ -64,24 +64,66 @@ function slotVazio(n) {
 /** @type {Product[]} */
 export const PRODUCTS = [
   {
-    code: "TRAPDOOR_01",
-    name: "TrapDoor",
+    code: "ORIGAMI_01",
+    name: "Origami",
     type: "web",
-    tagline: "Cola um contrato de aluguel, recebe as cláusulas que violam a Lei do Inquilinato.",
+    tagline: "Do texto ao episódio publicado: vozes, trilha, vídeo e capas com IA local.",
     why:
-      "Já vi gente assinando contrato de aluguel sem entender o que estava " +
-      "aceitando — queria algo que lesse a letra miúda em segundos e citasse a lei.",
-    chips: ["Python", "Anthropic API", "Streamlit"],
+      "Escrever a história eu sei; narrar, ilustrar, musicar e montar cada episódio " +
+      "à mão levava dias — queria uma linha de produção que só me chamasse para decidir.",
+    chips: ["Python", "Claude API", "ComfyUI"],
     media: {
       kind: "img",
-      path: "github.com/SirDann-sys/trapdoor",
-      src: "img/trapdoor-v1.webp",
-      alt: "TrapDoor analisando um contrato de aluguel: cláusulas abusivas destacadas com a regra e o artigo violado",
+      path: "github.com/SirDann-sys/origami",
+      src: "img/origami-v2.webp",
+      alt: "Ilustração do Origami: um texto vira um tsuru de papel e sai como episódio em vídeo, passando por vozes, trilha, vídeo e capas",
       w: 1200,
       h: 675,
     },
-    demo: null,
-    repo: "https://github.com/SirDann-sys/trapdoor",
+    demo: "https://origami.sunnar.com.br/",
+    repo: "https://github.com/SirDann-sys/origami",
+    meta: "2026",
+  },
+  {
+    code: "LUPA_01",
+    name: "Lupa do Aluguel",
+    type: "web",
+    tagline: "Cola o contrato ou envia o PDF: aponta as cláusulas que violam a Lei do Inquilinato.",
+    why:
+      "Já vi gente assinando contrato de aluguel sem entender o que estava aceitando. " +
+      "Aqui a IA só lê; quem aplica a lei é código testado, e cada achado cita o trecho.",
+    chips: ["FastAPI", "LLM + JSON Schema", "PostgreSQL"],
+    media: {
+      kind: "img",
+      path: "github.com/SirDann-sys/lupa-do-aluguel",
+      src: "img/lupa-do-aluguel-v1.webp",
+      alt: "Ilustração da Lupa do Aluguel: uma lupa sobre um contrato com cláusulas marcadas, destacando uma caução de 5 meses acima do limite de 3",
+      w: 1200,
+      h: 675,
+    },
+    demo: "https://sirdann-sys.github.io/lupa-do-aluguel/",
+    repo: "https://github.com/SirDann-sys/lupa-do-aluguel",
+    meta: "2026",
+  },
+  {
+    code: "RPA_01",
+    name: "Robô RPA Challenge",
+    type: "cli",
+    tagline: "Robô em Python com BotCity que preenche um formulário que embaralha os campos a cada rodada.",
+    why:
+      "Queria conhecer na prática o RPA em Python da BotCity e provar um robô " +
+      "que acha cada campo pelo rótulo, não pela posição. Roda todo dia no GitHub Actions.",
+    chips: ["Python", "BotCity", "GitHub Actions"],
+    media: {
+      kind: "img",
+      path: "github.com/SirDann-sys/robo-rpa-challenge",
+      src: "img/rpa-challenge-v2.webp",
+      alt: "Ilustração do Robô RPA Challenge: formulário com campos embaralhados sendo preenchidos pelo rótulo, com 100% de acerto e execução diária",
+      w: 1200,
+      h: 675,
+    },
+    demo: "https://sirdann-sys.github.io/robo-rpa-challenge/",
+    repo: "https://github.com/SirDann-sys/robo-rpa-challenge",
     meta: "2026",
   },
   {
@@ -126,7 +168,5 @@ export const PRODUCTS = [
     repo: "https://github.com/SirDann-sys/sunnar-terminal-web",
     meta: "2026",
   },
-  slotVazio(4),
-  slotVazio(5),
   slotVazio(6),
 ];

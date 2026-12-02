@@ -8,22 +8,22 @@ import { esc } from "../esc.js";
 
 /** @type {{key: string, value: string, note?: string, tone?: "live"}[]} */
 const SPEC = [
-  { key: "local", value: "goiânia · go · br", note: "// aberto a mudança" },
+  { key: "local", value: "goiânia · go · br", note: "// disponível para remoto" },
+  { key: "foco", value: "back-end python · ia generativa" },
   {
     key: "edu",
     value: "análise e desenvolvimento de sistemas · fiap",
-    note: "// em curso",
+    note: "// 2026 – 2028",
   },
   { key: "edu_prev", value: "técnico em eletrônica · ifg", note: "// concluído" },
   {
     key: "work_prev",
-    value: "técnico eletrônico jr · kantar",
-    note: "// bancada e servidores",
+    value: "técnico eletrônico jr · kantar ibope media",
+    note: "// troubleshooting e servidores sob SLA",
   },
-  { key: "lang", value: "python · java · c · dart" },
-  { key: "infra", value: "linux · docker · git · redes" },
-  { key: "idiomas", value: "português nativo · inglês técnico", note: "// leitura" },
-  { key: "status", value: "aberto a estágio em desenvolvimento", tone: "live" },
+  { key: "lang", value: "python · sql · java · javascript" },
+  { key: "idiomas", value: "português nativo · inglês intermediário" },
+  { key: "status", value: "aberto a estágio ou júnior em desenvolvimento", tone: "live" },
 ];
 
 // Trajetória em primeira pessoa. `lead` (opcional) é a frase de
@@ -32,37 +32,39 @@ const SPEC = [
 const TRAJECTORY = [
   {
     text:
-      "Vim do hardware. Fiz técnico em eletrônica no IFG e passei quase dois anos em bancada " +
-      "de assistência técnica, diagnosticando equipamento de medição de audiência, dispositivos " +
-      "de rede e servidores de recepção.",
+      "Desenvolvo em Python com foco em back-end e IA generativa: pipelines com LLM e saída " +
+      "validada por JSON Schema, filas de jobs em SQLite, automação RPA e testes com pytest " +
+      "rodando em CI.",
   },
   {
-    lead: "Bancada não é coisa que eu deixei para trás. É onde eu aprendi a trabalhar.",
+    lead: "Vim do hardware.",
     text:
-      "Depurar uma placa é a mesma disciplina que depurar um sistema: isolar a variável, " +
-      "reproduzir a falha, provar a causa antes de trocar a peça. Mudou o substrato, não o raciocínio.",
+      "Fiz técnico em eletrônica no IFG e passei quase dois anos na Kantar IBOPE Media " +
+      "diagnosticando equipamentos de medição de audiência, dispositivos de rede e servidores " +
+      "de recepção, sob SLA. De lá trouxe o hábito de reproduzir a falha e provar a causa antes " +
+      "de mexer no código.",
   },
   {
     text:
-      "Hoje estudo Análise e Desenvolvimento de Sistemas na FIAP e levo o resto do ofício junto: " +
-      "operar sob SLA e registrar o que foi feito para o próximo entender sem precisar perguntar. " +
-      "Este domínio é onde eu testo coisas: o que sobrevive ao teste vira módulo no vault, o resto " +
-      "fica como aprendizado.",
+      "Hoje curso Análise e Desenvolvimento de Sistemas na FIAP. Os projetos que considero " +
+      "prontos estão no vault, cada um com código público e, quando roda no navegador, uma demo.",
   },
 ];
 
 // Reaproveita o .card-chips do #vault.
 const STACK = [
   "Python",
-  "Java",
-  "C",
-  "Dart / Flutter",
-  "HTML / CSS",
-  "JavaScript",
+  "FastAPI",
+  "SQL / PostgreSQL",
+  "SQLite",
+  "LLMs / Claude API",
+  "RPA / BotCity",
+  "pytest",
+  "GitHub Actions",
+  "Docker",
   "Git",
   "Linux",
-  "Docker",
-  "Arduino",
+  "JavaScript",
 ];
 
 // `external: true` abre em nova aba (com rel de segurança); mailto:
@@ -115,7 +117,7 @@ export function renderWhoami() {
 
         <p class="route-cmd"><span class="u">sunnar@root:~$</span> whoami</p>
         <h1 class="whoami-out">danilo_mendes</h1>
-        <p class="whoami-role">&gt; desenvolvedor em formação · base em hardware, redes e linux</p>
+        <p class="whoami-role">&gt; desenvolvedor python · back-end e ia generativa</p>
 
         <div class="whoami-spec glass">${spec}</div>
 
